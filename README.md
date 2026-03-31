@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ana Andressa
+Planejamento e Análise Financeira | Relações com Investidores
 
-<!--
-**ana-andressa/ana-andressa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<sub><strong>PT</strong></sub>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atuação em FP&A com foco em análise financeira, planejamento e suporte à tomada de decisão, incluindo elaboração de reports executivos e materiais para investidores, com uso de automação e IA para eficiência e escalabilidade dos processos financeiros.
+
+
+<sub><strong>EN</strong></sub>
+
+FP&A professional focused on financial analysis, planning and decision support, with experience in executive reporting and investor materials, leveraging automation and AI to scale financial processes.
+
+
+Brasil · [LinkedIn](https://www.linkedin.com/in/ana-andressa/) 
